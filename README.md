@@ -14,3 +14,7 @@ Conducted detailed analysis to identify key trends, integrated cross-functional 
 
 <h2>Supply Chain View</h2>
 <img width="1282" height="720" alt="Supply Chain View" src="https://github.com/user-attachments/assets/db8a15df-6fd0-4517-842e-32718744c285" />
+
+
+Due to the large size of report uploaded it to the drive and attaching the link here.
+https://drive.google.com/file/d/1AdyXjqmEXND-3hb7uXe28XCG60zEky-c/view?usp=drive_link
